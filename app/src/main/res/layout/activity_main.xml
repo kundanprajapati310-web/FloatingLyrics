@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <Button
+        android:id="@+id/btnOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. फ्लोटिंग स्क्रीन की परमिशन दें"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnNotification"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. म्यूजिक सुनने की परमिशन दें"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="दोनों परमिशन देने के बाद कोई भी गाना चलाएं। लिरिक्स अपने आप सेव होकर दिखेंगे।"
+        android:textAlignment="center"
+        android:textSize="16sp"/>
+</LinearLayout>
