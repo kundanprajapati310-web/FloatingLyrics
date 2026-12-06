@@ -12,6 +12,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.4'
+      - name: Auto Fix XML Links
+        run: |
+          sed -i 's|http://android.com|http://android.com|g' app/src/main/AndroidManifest.xml app/src/main/res/layout/activity_main.xml
       - name: Build Debug APK
         run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
